@@ -1,46 +1,36 @@
 👋 Hi, I'm Rotenda Ramugondo
 
 ### Education 
-Bsc Computing graduate  
-Bsc Computer Science Hons student
+Academic Excellence Award, Bsc Computer Science 2026
+Bsc Computer Science(Hons), 2027
 
 -----
 
-### 💻 Aspiring Software Engineer / Data Engineer
+### 💻 Cyber Security Engineer @Standard Bank Group / Mainframe & AWS 
 
-📍 Based Midrand in South Africa  
+📍 Based Marshall Town, Johannesburg in South Africa  
 
-📫 Contact: rotenda.ra@yahoo.com / rotenda.ra@gmail.com
+📫 Contact
+rotenda.ra@yahoo.com 
+rotenda.ra@gmail.com
 
 ------
 
-## 🚀 Projects
-
-#1 🏠 R&R Homes – Real Estate Web App [A full-stack web application]
-
-Stack (React + Asp.net core + MySQL)
-
-🧩 Features:  
-- User Authentication  
-- Real-time Property Search  
-- DB Integration  
-
-> Status: In Development  
+Projects 
 
 -----
 
 ## 📚 What I'm Learning
 
-- UI/UX Deisgn 
-- Frontend & Backend Integration (ReactJs + ASP.net core)
-- Data Engineering Concepts
+- Cryptography 
+- AWS Cloud Security 
 
 -----
 
 ## 🛠 Tech Stack
 
-Frontend:   HTML | CSS | JavaScript | React | React native | Qt 
-Backend:    ASP.Net core 
-Database:   PosgreSQL | MongoDB | MyQSL 
-Languages:  Python | C# | JavaScript | C++ 
-Tools:      Git | GitHub | VS Code 
+Frontend:  HTML | CSS | JavaScript | React 
+Backend & Scripting : Java | Springboot Framework | python 
+Database:  SQL
+Tools:  Git | GitHub | VS Code 
+Security : Mainframe & AWS Security Analysis and Engineering 
