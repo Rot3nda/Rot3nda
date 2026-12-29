@@ -1,7 +1,8 @@
+
 👋 Hi, I'm Rotenda Ramugondo
 
 
-💻 Current Role & Location
+💻 Profession & Location
 
 • Role: Cyber Security Engineer @ Standard Bank Group (Mainframe & AWS)
 • Location: Marshalltown, Johannesburg, South Africa
@@ -33,4 +34,5 @@
 
 📫 Contact
 
-• Email: rotenda.ra@gmail.com | rotenda.ra@yahoo.com
+• Primary Email: rotenda.ra@gmail.com
+• Secondary Email: rotenda.ra@yahoo.com
