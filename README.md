@@ -3,7 +3,7 @@
 ## 💻 Profession & Location
 
 * **Role:** Cyber Security Engineer @ Standard Bank Group (Mainframe & AWS)
-* **Location:** Marshalltown, Johannesburg, South Africa
+* **Location:** Johannesburg, South Africa
 
 ---
 
