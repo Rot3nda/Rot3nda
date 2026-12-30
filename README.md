@@ -10,7 +10,7 @@
 ## 🎓 Education
 
 * **BSc Computer Science (Hons)** — *2027*
-* **BSc Computer Science** — *2026* | *Academic Excellence Award*
+* **BSc Computer Science** — *2025* | *Academic Excellence Award*
 
 ---
 
